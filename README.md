@@ -1,6 +1,13 @@
-# HR Management System | Personel ve İK Yönetim Sistemi
+# 🏢 HR Management System | Personel ve İK Yönetim Sistemi
 
-> 🇹🇷 Türkçe | 🇬🇧 English | .NET 8 | WPF | REST API | Clean Architecture
+[![.NET](https://img.shields.io/badge/.NET-8.0-512BD4.svg)](https://dotnet.microsoft.com/)
+[![WPF](https://img.shields.io/badge/WPF-.NET-5C2D91.svg)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/)
+[![REST API](https://img.shields.io/badge/REST-API-FF6C37.svg)](https://restfulapi.net/)
+[![Clean Architecture](https://img.shields.io/badge/Clean-Architecture-4E8C6B.svg)](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+[![JWT](https://img.shields.io/badge/JWT-Secure-000000.svg)](https://jwt.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> 🇹🇷 **Türkçe** | 🇬🇧 **English** | 🖥️ **WPF Desktop** | ⚙️ **REST API** | 🏗️ **Clean Architecture** | 🔐 **JWT Auth**
 
 ---
 
